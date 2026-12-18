@@ -14,14 +14,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1\n"
 
-#: src/index.html:20 src/app.tsx:28 src/manifest.json:0
+#: src/index.html:20 src/app.tsx:18 src/manifest.json:0
 #: io.github.engcurious.cockpit_filesync.metainfo.xml:5
 msgid "File synchronization"
 msgstr "Dateisynchronisierung"
-
-#: src/app.tsx:32
-msgid "Running on $0"
-msgstr "Läuft auf $0"
 
 #: io.github.engcurious.cockpit_filesync.metainfo.xml:6
 msgid "File synchronization with rsync"
@@ -30,7 +26,3 @@ msgstr "Dateisynchronisierung mit rsync"
 #: io.github.engcurious.cockpit_filesync.metainfo.xml:8
 msgid "This Cockpit application for local and remote file synchronization is under development."
 msgstr "Diese Cockpit-Anwendung zur Dateisynchronisierung auf lokalen und entfernten Systemen ist in Entwicklung."
-
-#: src/app.tsx:17
-msgid "Unknown"
-msgstr "Unbekannt"

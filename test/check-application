@@ -14,20 +14,9 @@ import testlib
 class TestApplication(testlib.MachineCase):
     def testBasic(self):
         b = self.browser
-        m = self.machine
 
         self.login_and_go("/filesync")
-        # verify expected heading
-        b.wait_text(".pf-v6-c-card__title", "File synchronization")
-
-        # verify expected host name
-        hostname = m.execute("cat /etc/hostname").strip()
-        b.wait_in_text(".pf-v6-c-alert__title", "Running on " + hostname)
-
-        # change current hostname
-        self.write_file("/etc/hostname", "new-" + hostname)
-        # verify new hostname name
-        b.wait_in_text(".pf-v6-c-alert__title", "Running on new-" + hostname)
+        b.wait_text("h1", "File synchronization")
 
         # change language to German
         b.switch_to_top()
@@ -45,9 +34,7 @@ class TestApplication(testlib.MachineCase):
 
         b.go("/filesync")
         b.enter_page("/filesync")
-        # page label (from js) should be translated
-        b.wait_text(".pf-v6-c-card__title", "Dateisynchronisierung")
-        b.wait_in_text(".pf-v6-c-alert__title", "Läuft auf")
+        b.wait_text("h1", "Dateisynchronisierung")
 
 
 if __name__ == '__main__':
