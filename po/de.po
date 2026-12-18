@@ -1,8 +1,8 @@
-# starter-kit German translations
+# filesync German translations
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: starter-kit 1.0\n"
+"Project-Id-Version: filesync\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-03-09 16:09+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -14,26 +14,23 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1\n"
 
-#: src/index.html:20
-msgid "Cockpit Starter Kit"
-msgstr "Cockpit Bausatz"
+#: src/index.html:20 src/app.tsx:28 src/manifest.json:0
+#: io.github.engcurious.cockpit_filesync.metainfo.xml:5
+msgid "File synchronization"
+msgstr "Dateisynchronisierung"
 
-#: src/app.jsx:43
+#: src/app.tsx:32
 msgid "Running on $0"
 msgstr "Läuft auf $0"
 
-#: org.cockpit-project.starter-kit.metainfo.xml:6
-msgid "Scaffolding for a cockpit module"
-msgstr "Gerüst für ein Cockpit-Modul"
+#: io.github.engcurious.cockpit_filesync.metainfo.xml:6
+msgid "File synchronization with rsync"
+msgstr "Dateisynchronisierung mit rsync"
 
-#: org.cockpit-project.starter-kit.metainfo.xml:8
-msgid "Scaffolding for a cockpit module."
-msgstr "Gerüst für ein Cockpit-Modul."
+#: io.github.engcurious.cockpit_filesync.metainfo.xml:8
+msgid "This Cockpit application for local and remote file synchronization is under development."
+msgstr "Diese Cockpit-Anwendung zur Dateisynchronisierung auf lokalen und entfernten Systemen ist in Entwicklung."
 
-#: src/manifest.json:0 org.cockpit-project.starter-kit.metainfo.xml:5
-msgid "Starter Kit"
-msgstr "Bausatz"
-
-#: src/app.jsx:29
+#: src/app.tsx:17
 msgid "Unknown"
 msgstr "Unbekannt"

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="addon">
+  <id>io.github.engcurious.cockpit_filesync</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>File synchronization</name>
+  <summary>File synchronization with rsync</summary>
+  <description>
+    <p>
+      This Cockpit application for local and remote file synchronization is under development.
+    </p>
+  </description>
+  <extends>org.cockpit_project.cockpit</extends>
+  <launchable type="cockpit-manifest">filesync</launchable>
+  <url type="homepage">https://github.com/engcurious/cockpit-filesync</url>
+  <url type="bugtracker">https://github.com/engcurious/cockpit-filesync/issues</url>
+  <developer id="io.github.engcurious">
+    <name>engcurious</name>
+  </developer>
+</component>

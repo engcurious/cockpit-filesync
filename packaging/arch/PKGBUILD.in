@@ -1,9 +1,9 @@
-pkgname=cockpit-starter-kit
+pkgname=cockpit-filesync
 pkgver=VERSION
 pkgrel=1
-pkgdesc='Cockpit Starter Kit Example Module'
+pkgdesc='Cockpit application for file synchronization with rsync'
 arch=('x86_64')
-url='https://github.com/cockpit-project/starter-kit'
+url='https://github.com/engcurious/cockpit-filesync'
 license=(LGPL)
 source=("SOURCE" "NODE_CACHE")
 sha256sums=('SKIP' 'SKIP')
